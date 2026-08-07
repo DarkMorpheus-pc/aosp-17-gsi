@@ -1,14 +1,14 @@
-# aosp-17-gsi
-Android 17 (AOSP) Generic System Image (GSI) built from official Google sources.
+# aosp-vanilla-gsi
+Android (AOSP) Generic System Image (GSI) built from official Google sources.
 
-# Android 17 (AOSP) Generic System Image (GSI)
+# Android (AOSP) Generic System Image (GSI)
 
 An experimental, clean Generic System Image (GSI) built directly from the official Google AOSP sources for Android 17. Since compiled Android 17 targets are extremely rare at this stage, this project aims to provide developers and enthusiasts with early access to test system components and behavior.
 
 ---
 
 ## ⚙️ Build Information
-* **Android Version:** 17 (AOSP)
+* **Android Version:** 15 (AOSP)
 * **Build Date:** 2026-07-08
 * **Target Architecture:** ARM64 (a64)
 * **Flavor:** Vanilla (AOSP Clean, No GApps included)
